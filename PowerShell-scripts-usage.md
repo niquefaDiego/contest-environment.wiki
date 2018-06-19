@@ -1,4 +1,3 @@
-# PowerShell scripts usage
 
 ## Setting the solution folder
 
