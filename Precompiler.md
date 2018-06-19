@@ -65,7 +65,7 @@ int main() {
 	vector<int> v;
 	v.pb(4);
 	pair<int,double> p = mp(1,3.14159);
-    return 0;
+	return 0;
 }
 ```
 
@@ -79,7 +79,7 @@ int main() {
 	vector<int> v;
 	v.pb(4);
 	pair<int,double> p = mp(1,3.14159);
-    return 0;  
+	return 0;  
 }
 ```
 
@@ -114,7 +114,7 @@ int main() {
 	rep()
 		rep(j,m)
 			a[i] += j;
-    return 0;
+	return 0;
 }
 ```
 
@@ -132,6 +132,6 @@ int main() {
 	for ( int i = 0; i < n; ++i )
 		for ( int j = 0; j < m; ++j )
 			a[i] += j;
-    return 0;
+	return 0;
 }
 ```
