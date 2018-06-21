@@ -1,7 +1,7 @@
 
 ## Setting the solution folder
 
-Set the folder you will work on, for example to set the folder ``A`` inside folder ``_cf`` as the solution folder, run:
+Set the folder you will work on, for example to set the folder `A` inside folder `_cf` as the solution folder, run:
 ```PowerShell
 $task="_cf\A"
 ```
@@ -20,9 +20,14 @@ To initalize **$task** folder run the command:
 .\init.ps1
 ```
 
-If instead of initilizing **$task** folder you want to initialize other folders, then you can pass those folders as arguments, for example to initialize folders ``_cf\A``, ``_cf\B`` and ``_cf\C`` you can run:
+You can initialize a different folder by passing it as argument:
 ```PowerShell
-.\init _cf\A _cf\B _cf\C
+.\init.ps1 pathToSomeFolder
+```
+
+If you pass two arguments, the first will the parent folder and the second will be the number of folders to be initialized inside the parent folder. So to initialize folder `_cf\A`, `_cf\B` and `_cf\C` you can run:
+```PowerShell
+.\init _cf 3
 ```
 
 ## Add cases
@@ -53,19 +58,19 @@ test case
 
 ## Load a different solution
 
-If you have another solution (say ``alternative_main.cpp``) in the **$task** folder and want to use it instead (you should replace ``main.cpp`` with ``alternative_main.cpp``). You can do this by running:
+If you have another solution (say `alternative_main.cpp`) in the **$task** folder and want to use it instead (you should replace `main.cpp` with `alternative_main.cpp`). You can do this by running:
 ```PowerShell
 .\load alternative_main
 ```
 
 ## Compile
 
-To compile the ``$task\main.cpp`` file in the $task folder:
+To compile the `$task\main.cpp` file in the $task folder:
 ```PowerShell
 .\compile.ps1
 ```
 
-This will delete the ``$task\main.exe`` (if exists), then run the precompiler (``_\precompiler.exe``) and then compiling the code (creating a new ``$task\main.exe`` if the compilation finishes successfully).
+This will delete the `$task\main.exe` (if exists), then run the precompiler (`_\precompiler.exe`) and then compiling the code (creating a new `$task\main.exe` if the compilation finishes successfully).
 
 ## Run
 
@@ -95,9 +100,9 @@ If you only want to test with some test cases, you can pass those test cases as 
 ```PowerShell
 .\test.ps1 3 5 10
 ```
-Will run your program with ``$task\cases\3.in``, ``$task\cases\5.in`` and ``$task\cases\10.in`` and check if the output matches with ``$task\cases\3.out``, ``$task\cases\5.out`` and ``$task\cases\out``.
+Will run your program with `$task\cases\3.in`, `$task\cases\5.in` and `$task\cases\10.in` and check if the output matches `$task\cases\3.out`, `$task\cases\5.out` and `$task\cases\10.out`.
 
-Your program's output for case CASE_ID will be saved in ``$task\cases\CASE_ID.txt``.
+Also, your program's output for case CASE_ID will be saved in `$task\cases\CASE_ID.txt`.
 
 ## Show the results of a single case
 
